@@ -1,0 +1,2 @@
+setuptools>=65
+torch>=2.7.0
